@@ -8,6 +8,10 @@ Android demo for registering a face, identifying it against local profiles, and 
 
 ![Truverion Face Recognition for Android walkthrough showing the home screen, face registration, live recognition, match results, registered faces, and settings](assets/Truverion-face-recognition-android-sample-walkthrough.webp)
 
+### Face liveness detection
+
+![Android face liveness walkthrough showing the home screen, live liveness score, registered faces, and threshold settings](assets/Truverion-face-liveness-android-sample-walkthrough.webp)
+
 ## Run in Android Studio
 
 1. Open this folder in Android Studio. Install Android SDK Platform 33 when prompted. In **Settings → Build, Execution, Deployment → Build Tools → Gradle**, choose a **JDK 17** Gradle JVM for the included Gradle 7.5 wrapper.
