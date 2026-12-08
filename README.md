@@ -2,6 +2,12 @@
 
 Android demo for registering a face, identifying it against local profiles, and checking liveness during recognition. Registration works with the live camera or a photo. Face crops and templates are stored in the app's local SQLite database. The demo has no recognition server dependency.
 
+[Download the Truverion Face Android SDK](https://drive.google.com/file/d/1vB58P-U-HsG9s0uUhFQk4JC1wPwD4oMd/view?usp=sharing)
+
+## Sample application walkthrough
+
+![Six Android screens showing the home screen, face registration, face recognition, recognition results, live liveness scoring, and the combined match result](assets/Truverion-Face-Android-Branded-Walkthrough.jpg)
+
 ## Run in Android Studio
 
 1. Open this folder in Android Studio. Install Android SDK Platform 33 when prompted. In **Settings → Build, Execution, Deployment → Build Tools → Gradle**, choose a **JDK 17** Gradle JVM for the included Gradle 7.5 wrapper.
