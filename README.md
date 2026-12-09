@@ -1,34 +1,36 @@
 # Truverion Face for Android
 
-Android demo for registering a face, identifying it against local profiles, and checking liveness during recognition. Registration works with the live camera or a photo. Face crops and templates are stored in the app's local SQLite database. The demo has no recognition server dependency.
+Register faces from the camera or photo library, then match a live face against profiles stored on the device. Use the liveness-enabled mode to check the live capture during matching.
 
 [Download the Truverion Face Android SDK](https://drive.google.com/file/d/1vB58P-U-HsG9s0uUhFQk4JC1wPwD4oMd/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech)
-
-[Setup](#run-in-android-studio) · [Walkthrough](#sample-application-walkthrough) · [Try the demo](#try-the-demo)
-
-## Sample application walkthrough
-
-![Six Android screens showing the home screen, face registration, face recognition, recognition results, live liveness scoring, and the combined match result](assets/Truverion-Face-Android-Branded-Walkthrough.jpg)
 
 ## Requirements
 
 - Android Studio with Android SDK Platform 33 and JDK 17.
-- An ARM Android device running Android 7.0 or later.
-- The matching Core SDK module and license.
+- An ARM Android phone running Android 7.0 or later, with USB debugging enabled.
+- The matching SDK and a license for `tech.truverion.face.core`.
 
 ## Run in Android Studio
 
-1. Download the Core SDK and supply the matching `libfacesdk/` Gradle module at the project root. The camera AAR is included.
-2. Open the project in Android Studio. Install Android SDK Platform 33 and select JDK 17 as the Gradle JVM.
-3. Place your licensed SDK key at `app/src/main/assets/license` with no extension. Use a license issued for `tech.truverion.face.core`.
-4. Sync Gradle, connect an ARM Android device with USB debugging enabled, and run the `app` configuration.
+1. Download the SDK. Place the matching Core `libfacesdk/` Gradle module in the repository root, next to `app/`.
+2. Add a license issued for `tech.truverion.face.core` at `app/src/main/assets/license` without a file extension.
+3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
+4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
 
 ## Try the demo
 
-1. Register a face using **Open Camera** or **Choose a Photo**.
-2. Use **Face Recognition** to match against saved profiles or **Liveness + Recognition** to require a liveness check.
-3. Open **Match details** to inspect the result.
+1. Use **Open Camera** or **Choose a Photo** to register a face.
+2. Use **Face Recognition** to match a live face against saved profiles, or **Liveness + Recognition** to check liveness during matching.
+3. Tap **Match details** to review the comparison.
 
-## If Gradle 7.5 times out
+## Sample application walkthrough
 
-Android Studio downloads Gradle 7.5 automatically on first sync using the included Gradle Wrapper. First sync requires access to the Gradle distribution endpoint and its download redirects, Google Maven, Maven Central, and the Gradle Plugin Portal. If it times out, check the network or configure your proxy in Android Studio, then retry sync. Keep the HTTPS distribution URL in the shared project so it works across machines.
+![Home, face registration, live recognition, match results, and liveness-assisted matching](assets/Truverion-Face-Android-Branded-Walkthrough.jpg)
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| Gradle sync cannot find the SDK | Check that the \`libfacesdk/\` module for this edition is in the project root layout described above. |
+| Gradle download times out | Confirm your network can reach the Gradle distribution server and its redirects, then retry sync. |
+| SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.face.core`. |
