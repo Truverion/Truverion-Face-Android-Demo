@@ -2,7 +2,7 @@
 
 Register faces from the camera or photo library, then match a live face against profiles stored on the device. Use the liveness-enabled mode to check the live capture during matching.
 
-[Download the Truverion Face Android SDK](https://drive.google.com/file/d/1vB58P-U-HsG9s0uUhFQk4JC1wPwD4oMd/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech)
+[Download the Truverion Face Android SDK](https://drive.google.com/file/d/1vB58P-U-HsG9s0uUhFQk4JC1wPwD4oMd/view?usp=sharing) · [Developer documentation](https://docs.truverion.tech) · [Contact & Support](#contact--support)
 
 ## Requirements
 
@@ -34,3 +34,22 @@ Register faces from the camera or photo library, then match a live face against 
 | Gradle sync cannot find the SDK | Check that the \`libfacesdk/\` module for this edition is in the project root layout described above. |
 | Gradle download times out | Confirm your network can reach the Gradle distribution server and its redirects, then retry sync. |
 | SDK activation fails | Check the license file location and confirm the license was issued for `tech.truverion.face.core`. |
+
+## Contact & Support
+
+Contact Truverion for SDK integration, demo access, licensing, or technical support. See the [GitBook support guide](https://docs.truverion.tech/resources-and-support/contact-and-support) for what to include in your request.
+
+| Channel | Contact |
+| --- | --- |
+| ✉️ Email | [contact@truverion.tech](mailto:contact@truverion.tech) |
+| ✈️ Telegram | [@truverion](https://t.me/truverion) |
+| 💬 WhatsApp | [+1 (706) 254-1372](https://wa.me/17062541372) |
+
+### Website & social links
+
+| Channel | Link |
+| --- | --- |
+| 🌐 Website | [truverion.tech](https://truverion.tech) |
+| 💼 LinkedIn | [Truverion](https://www.linkedin.com/company/truverion) |
+| ⓕ Facebook | [Truverion](https://www.facebook.com/share/1FbpXN8z6x/) |
+| 𝕏 X | [@Truverion](https://x.com/Truverion) |
