@@ -7,7 +7,7 @@
 
 Register a face from the camera or a photo. Compare a live capture against a profile stored on the device, with an optional liveness check.
 
-**[Download SDK](https://drive.google.com/file/d/1vB58P-U-HsG9s0uUhFQk4JC1wPwD4oMd/view?usp=sharing)** · [GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application)
+[GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application)
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
@@ -37,7 +37,7 @@ cd Truverion-Face-Android-Demo
 
 ### Install the SDK and run in Android Studio
 
-1. Download the SDK. Place the matching Core `libfacesdk/` Gradle module in the repository root, next to `app/`.
+1. Place the matching Core `libfacesdk/` Gradle module in the repository root, next to `app/`.
 2. Add a license issued for `tech.truverion.face.core` at `app/src/main/assets/license` without a file extension.
 3. Open the repository root in Android Studio. Set the **Gradle JVM** to JDK 17 and sync the project.
 4. Select your connected phone, run the **app** configuration, and allow camera access when prompted.
