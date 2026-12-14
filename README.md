@@ -11,7 +11,9 @@ Register a face from the camera or a photo. Compare a live capture against a pro
 
 **[Truverion-Face-Android.zip](https://drive.google.com/file/d/1wJN5RpoAIHCjyeAUD00BobmMXC_rEkdy/view?usp=sharing)**
 
-Extract the ZIP and follow the setup steps below for Android.
+This link opens the runnable project ZIP for Android. GitHub’s **Code → Download ZIP** downloads the README and its images. If Drive asks for access, [contact Truverion](mailto:contact@truverion.tech) with the ZIP filename.
+
+Extract the project ZIP and follow the [setup instructions](#setup).
 
 [Platform guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
