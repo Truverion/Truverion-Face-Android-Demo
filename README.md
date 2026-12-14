@@ -11,6 +11,10 @@ Register a face from the camera or a photo. Compare a live capture against a pro
 
 [Features](#features) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Troubleshooting](#troubleshooting) · [Support](#contact--support)
 
+## Download the demo
+
+[Truverion-Face-Android.zip](https://drive.google.com/file/d/1wJN5RpoAIHCjyeAUD00BobmMXC_rEkdy/view?usp=sharing)
+
 ## Features
 
 - Enroll a face from the camera or photo library.
