@@ -3,9 +3,13 @@
   <img src="assets/truverion-logo.svg" alt="Truverion" width="240">
 </picture>
 
-# Face Recognition and Liveness for Android
+# Face Recognition and Face Liveness Detection SDK for Android
 
-Register a face from the camera or a photo. Compare a live capture against a profile stored on the device, with an optional liveness check.
+Truverion Face Recognition SDK for Android provides on-device facial recognition, face matching and passive face liveness detection for mobile identity verification and biometric authentication.
+
+Register faces using the camera or photo library, compare live facial captures against enrolled profiles and perform face anti-spoofing checks with offline processing.
+
+[Face Recognition SDK](https://truverion.tech/face-recognition-sdk/) · [Face Liveness Detection SDK](https://truverion.tech/face-liveness-detection-sdk/) · [Online Demo](https://truverion.tech/face-verification-lab/) · [Developer Documentation](https://docs.truverion.tech/)
 
 ## Download the demo
 
@@ -18,9 +22,17 @@ Demo downloads are available by request.
 
 ## Features
 
-- Enroll a face from the camera or photo library.
-- Match against profiles stored on the device.
-- Review liveness and match details.
+- On-device face recognition for Android
+- Face registration using camera or photo library
+- Real-time facial matching
+- Passive face liveness detection
+- Face anti-spoofing
+- Facial similarity and liveness scoring
+- Configurable matching and liveness thresholds
+- Local storage of registered face profiles
+- Offline biometric processing
+- Android Studio integration
+- Application ID-based license activation
 
 ## Requirements
 
@@ -72,6 +84,19 @@ Launch the app and check the license status before starting the workflow.
 - [Read the GitBook sample guide](https://docs.truverion.tech/face-biometrics/face-recognition-sdk/mobile/android/sample-application) for the platform walkthrough.
 - [Check platform compatibility](https://docs.truverion.tech/get-started/platform-compatibility) before integrating the SDK.
 - Explore the companion demo in [Face Pro for Android](https://github.com/Truverion/Truverion-Face-Pro-Android-Demo).
+
+## Licensing and Evaluation
+
+The Truverion Face Recognition and Face Liveness Detection SDKs for Android are available for evaluation and commercial deployment.
+
+- 30-day free evaluation license
+- Perpetual commercial licensing
+- One-time payment
+- Unlimited verification within licensed deployments
+- No per-verification fees
+- Application ID-based licensing
+
+[View Pricing and Licensing](https://truverion.tech/pricing/) · [Request a Free Trial](https://truverion.tech/contact-us/)
 
 ## Contact & Support
 
